@@ -9,8 +9,8 @@ brew install --cask thomas-schreck/tap/hexwerk   # the app
 brew install thomas-schreck/tap/hexwerk          # the hexwerk command line tool
 ```
 
-Apple silicon only. The app is not notarized: on first start allow it under
-*System Settings → Privacy & Security → Open Anyway*.
+Apple silicon only. Since 0.4.1 the app is signed with a Developer ID and
+notarized by Apple, and it updates itself (Sparkle).
 
 The cask and the formula are updated automatically by hexwerk's release
 workflow (`update.sh`). Issues and questions belong in the
