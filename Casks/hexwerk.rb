@@ -7,6 +7,8 @@ cask "hexwerk" do
   desc "Hex editor with Kaitai Struct, YARA-X and scripting"
   homepage "https://github.com/thomas-schreck/hexwerk"
 
+  # hexwerk updates itself with Sparkle (since 0.4.0).
+  auto_updates true
   depends_on arch: :arm64
   depends_on :macos
 
@@ -19,10 +21,4 @@ cask "hexwerk" do
     "~/Library/Preferences/de.schreck-thomas.hexwerk.plist",
     "~/Library/Saved Application State/de.schreck-thomas.hexwerk.savedState",
   ]
-
-  caveats <<~EOS
-    hexwerk is ad-hoc signed and not notarized. On first start macOS blocks it:
-    open it once, then allow it under
-      System Settings → Privacy & Security → Open Anyway
-  EOS
 end
