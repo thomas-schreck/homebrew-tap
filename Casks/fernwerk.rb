@@ -1,6 +1,6 @@
 cask "fernwerk" do
-  version "0.1.0"
-  sha256 "d0eccec6ded3e611ae4d3520ca28112b2f89da2460b99b1ec0bd1e4849ea7333"
+  version "0.1.1"
+  sha256 "6beb78b661abd023abec60122414097122bb654d214c33d35ce7387e2996d260"
 
   url "https://github.com/thomas-schreck/fernwerk/releases/download/v#{version}/Fernwerk-#{version}.zip"
   name "Fernwerk"
