@@ -13,6 +13,7 @@ cask "fernwerk" do
   depends_on macos: :golden_gate
 
   app "Fernwerk.app"
+  binary "#{appdir}/Fernwerk.app/Contents/Helpers/fernwerk"
 
   uninstall launchctl: "de.schreck-thomas.fernwerk.daemon",
             quit:      "de.schreck-thomas.fernwerk"
