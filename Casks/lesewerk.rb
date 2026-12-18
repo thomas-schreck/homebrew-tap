@@ -1,6 +1,6 @@
 cask "lesewerk" do
-  version "0.3.0"
-  sha256 "394c1d217161355fb19cf4d456c573a2bf33aaa3c39688cacbbddd69cbb085b0"
+  version "0.3.1"
+  sha256 "336481e6e5b3b03b9f109e3bf3be4e89ed7cf3b4a36bc72bdfc3e0ff7fbd7df4"
 
   url "https://github.com/thomas-schreck/lesewerk/releases/download/v#{version}/lesewerk-#{version}.zip"
   name "lesewerk"
