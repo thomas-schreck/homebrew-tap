@@ -1,8 +1,8 @@
 class Hexwerk < Formula
   desc "Command-line hex tool with Kaitai Struct, YARA-X and scripting"
   homepage "https://github.com/thomas-schreck/hexwerk"
-  url "https://github.com/thomas-schreck/hexwerk/releases/download/v0.5.2/hexwerk-cli-0.5.2-arm64.tar.gz"
-  sha256 "b0b986f918f98d213678ad3445fd2e8ac0131431d5822aea35b5119844d54f8d"
+  url "https://github.com/thomas-schreck/hexwerk/releases/download/v0.5.3/hexwerk-cli-0.5.3-arm64.tar.gz"
+  sha256 "fea8666b9db18b26260cf4a6096c06d3e4a5d8e26450be3c4c59fc100de23836"
   license "MIT"
 
   depends_on arch: :arm64

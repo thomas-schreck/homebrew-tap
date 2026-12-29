@@ -1,6 +1,6 @@
 cask "hexwerk" do
-  version "0.5.2"
-  sha256 "eb7cdfedcc58210957b05b60f681a2b3a32e52e16a3a6c86e49bdf68635863f9"
+  version "0.5.3"
+  sha256 "8056b36fba355422cd7ad0b2410e623569a2224076c5377a1e6ecde7d70ea598"
 
   url "https://github.com/thomas-schreck/hexwerk/releases/download/v#{version}/hexwerk-#{version}.zip"
   name "hexwerk"
